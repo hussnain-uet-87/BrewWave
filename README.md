@@ -1,12 +1,27 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### 📌 BrewWave – Coffee Brand Landing Page
 
-Currently, two official plugins are available:
+A concept landing page for **BrewWave**, a modern coffee brand ☕.
+Built with **React + Tailwind CSS** and enhanced using **GSAP ScrollTrigger animations** to create an interactive, scroll-driven storytelling experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 🚀 Features
 
-## Expanding the ESLint configuration
+* Smooth **scroll animations** with GSAP ScrollTrigger
+* **Responsive UI** using Tailwind CSS
+* **Modern layout** with brand-inspired color palette
+* Conceptual branding for a coffee shop landing page
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🛠️ Tech Stack
+
+* **React**
+* **Tailwind CSS**
+* **GSAP (ScrollTrigger)**
+* **Vercel** (deployment)
+
+### 🌐 Live Demo
+
+[https://brewwave.vercel.app/]
+
+---
+
+
